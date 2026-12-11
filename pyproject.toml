@@ -35,7 +35,7 @@ dependencies = [
     "sphinx-gated-directives==v1.1.2",
     "teachbooks-zoomies==0.2.6",
     #"teachbooks-questions==0.4.2",
-    "teachbooks-questions @ git+https://github.com/TeachBooks/TeachBooks-questions@Tom-van-Woudenberg-patch-1",
+    "teachbooks-questions @ git+https://github.com/TeachBooks/TeachBooks-questions@fix/evalf-plain-number-rounding",
     "sphinx-sticky-margin==1.1.4",
     "teachbooks-fetch==0.0.3"
 ]
